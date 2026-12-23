@@ -2,16 +2,29 @@
 html,body{overflow-x:clip!important;max-width:100%}
 img,video{max-width:100%}
 header{max-width:100vw}
-.hero p,.lede{color:#4a044e!important}
+.hero p,.lede{color:#d6daf5!important}
 
 
 /* Flaw fix: contrast, tall header, badge, burger */
 header{height:60px!important;min-height:60px!important;padding-top:6px!important;padding-bottom:6px!important}
-header .logo{color:#2e1065!important}
-.burger{background:rgba(46,16,101,.92)!important;border:1px solid rgba(46,16,101,.35)!important;width:44px!important;height:44px!important}
+header .logo{color:#ffffff!important}
+.burger{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.35)!important;width:44px!important;height:44px!important}
 .burger span{background:#fff!important}
 .burger.open span{background:#fff!important}
-.hero .eyebrow{color:#7c2d12!important}
-.hero .ghost{color:#3b0764!important;border:1.5px solid #6d28d9!important;background:rgba(255,255,255,.75)!important;font-weight:700}
-.hero .pill{display:inline-block!important;width:auto!important;max-width:100%;padding:8px 12px!important;font-size:13px!important;line-height:1.35!important;border-radius:999px!important;background:rgba(255,255,255,.78)!important;color:#4a044e!important}
+.hero .eyebrow,.eyebrow{color:#fbbf24!important}
+.hero .ghost{color:#ffffff!important;border:1.5px solid rgba(255,255,255,.45)!important;background:rgba(255,255,255,.08)!important;font-weight:700}
+.hero .pill{display:inline-block!important;width:auto!important;max-width:100%;padding:8px 12px!important;font-size:13px!important;line-height:1.35!important;border-radius:999px!important;background:rgba(10,10,31,.72)!important;color:#ffffff!important;border:1px solid rgba(255,255,255,.35)!important}
 #menu{top:60px!important}
+
+.menu.open{background:#14101f!important}
+
+/* Contrast correction 2026-12-23: dark surface restored, no white on light */
+body{background:#0a0a1f!important;color:#f7f8ff!important}
+h1,h2,h3,.bigscore,.score,label,.tile h3,.concept h3,.panel h3{color:#f7f8ff!important}
+.lede,.sub,.tile p,.concept p,.proof li,.tile li,footer{color:#d6daf5!important}
+.card3d,.tile,.panel,.concept{background:rgba(18,18,48,.92)!important;color:#f7f8ff!important}
+.mini div{background:rgba(0,0,0,.45)!important;color:#d6daf5!important}
+input[type=text],select,textarea{background:#121230!important;color:#ffffff!important;border-color:rgba(255,255,255,.4)!important}
+button.preset,button.action{background:rgba(255,255,255,.14)!important;color:#ffffff!important;border-color:rgba(255,255,255,.4)!important}
+.menu a{color:#ffffff!important}
+a.src{color:#fcd34d!important}
