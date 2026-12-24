@@ -1,6 +1,5 @@
 /* Master audit fix: Escape closes menus, remove injected email pills. */
 (function(){
- clean();
  document.addEventListener('keydown',function(ev){
   if(ev.key!=='Escape')return;
   document.querySelectorAll('#menu.open,#siteMenu,.menu.open,.cl-panel.open,.bold-overlay.open,.mobile-menu.open,.menu-panel:not([hidden])').forEach(function(p){

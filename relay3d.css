@@ -1,0 +1,80 @@
+/* RelayLab super 3D, 2026-12-24. Identity kept: deep navy, violet, pink, gold. */
+html{overflow-x:visible!important}
+body{overflow-x:clip!important}
+main{overflow-x:clip}
+.orb{max-width:100vw}
+header{backdrop-filter:none!important;background:rgba(8,10,24,.94)!important}
+.burger{width:44px!important;height:44px!important;flex:0 0 44px!important}
+.menu{position:absolute;top:calc(100% + 10px);right:12px;width:min(92vw,380px);height:50dvh;max-height:50dvh!important;border-radius:24px;background:#101032!important;border:1px solid rgba(255,255,255,.22);box-shadow:0 34px 80px rgba(0,0,0,.55);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-10px) scale(.98);transform-origin:top right;transition:opacity .28s ease,transform .28s ease,visibility .28s;overflow:hidden;z-index:60}
+.menu.open{max-height:50dvh!important;opacity:1;visibility:visible;pointer-events:auto;transform:none}
+.menu-in{height:100%;box-sizing:border-box;padding:14px 18px!important;display:flex!important;flex-direction:column}
+.menu a{flex:1;display:flex!important;align-items:center;font-size:23px!important}
+section{scroll-margin-top:84px}
+
+/* Hero stage: baton track, orbit rings, floating chips, live pick card */
+.stage{position:relative;perspective:1100px;min-height:340px}
+.ring3d{position:absolute;left:50%;top:46%;border-radius:50%;border:2px dashed rgba(251,191,36,.55);pointer-events:none;transform-style:preserve-3d}
+.ring3d.r1{width:300px;height:300px;margin:-150px 0 0 -150px;animation:relayRing 16s linear infinite}
+.ring3d.r2{width:380px;height:380px;margin:-190px 0 0 -190px;border-color:rgba(236,72,153,.4);animation:relayRingR 24s linear infinite}
+@keyframes relayRing{from{transform:rotateX(68deg) rotateZ(0)}to{transform:rotateX(68deg) rotateZ(360deg)}}
+@keyframes relayRingR{from{transform:rotateX(74deg) rotateZ(360deg)}to{transform:rotateX(74deg) rotateZ(0)}}
+.baton-track{position:absolute;left:6%;right:6%;top:24px;height:64px;pointer-events:none;z-index:3}
+.baton-track svg{width:100%;height:100%;overflow:visible}
+.baton{position:absolute;left:0;top:16px;width:64px;height:20px;border-radius:999px;background:linear-gradient(90deg,#fbbf24,#ec4899,#7c3aed);box-shadow:0 14px 28px rgba(0,0,0,.45),inset 0 2px 3px rgba(255,255,255,.65);transform:rotate(-14deg);animation:relayPass 5.2s ease-in-out infinite;z-index:4}
+.baton::after{content:"";position:absolute;right:7px;top:4px;width:12px;height:12px;border-radius:50%;background:#fff}
+@keyframes relayPass{0%,100%{left:2%;top:34px;transform:rotate(-18deg) translateZ(0)}33%{left:42%;top:2px;transform:rotate(6deg) scale(1.08)}66%{left:76%;top:30px;transform:rotate(18deg)}}
+.node3d{position:absolute;width:34px;height:34px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,rgba(255,255,255,.24),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.35);box-shadow:0 16px 30px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.5);z-index:3;animation:relayChip 4.6s ease-in-out infinite}
+.node3d svg{width:18px;height:18px;color:#fbbf24}
+.node3d.n1{left:2%;top:52px}.node3d.n2{left:46%;top:6px;animation-delay:.7s}.node3d.n3{right:2%;top:50px;animation-delay:1.4s}
+.chip3d{position:absolute;z-index:5;display:flex;align-items:center;gap:7px;padding:9px 12px;border-radius:999px;background:rgba(16,16,50,.92);border:1px solid rgba(255,255,255,.28);box-shadow:0 18px 36px rgba(0,0,0,.45);font-size:12px;font-weight:900;color:#fff;animation:relayChip 4.2s ease-in-out infinite}
+.chip3d svg{width:16px;height:16px;color:#fbbf24;flex:none}
+.chip3d.c1{left:0;bottom:74px}.chip3d.c2{right:0;bottom:128px;animation-delay:.8s}.chip3d.c3{right:10px;bottom:18px;animation-delay:1.6s}
+@keyframes relayChip{0%,100%{translate:0 0}50%{translate:0 -9px}}
+.stage .card3d{margin-top:86px;animation:relayFloat 5.6s ease-in-out infinite}
+@keyframes relayFloat{0%,100%{transform:rotateY(-5deg) rotateX(3deg) translateY(0)}50%{transform:rotateY(4deg) rotateX(-2deg) translateY(-11px)}}
+.stage-shadow{position:absolute;left:12%;right:12%;bottom:-16px;height:34px;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.55),transparent 70%);filter:blur(6px);pointer-events:none}
+.concept{transform-style:preserve-3d}
+.concept:hover{transform:translateY(-5px) rotateX(2.5deg) rotateY(-2deg)!important}
+.tile{transform-style:preserve-3d}
+
+/* Prep tools */
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:18px;margin-top:22px}
+.tool-card{border-radius:24px;padding:22px;background:rgba(18,18,48,.94);border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 55px rgba(0,0,0,.34);transform-style:preserve-3d;transition:transform .3s ease,border-color .3s}
+.tool-card:hover{transform:translateY(-5px) rotateX(2deg);border-color:rgba(251,191,36,.55)}
+.tool-card h3{margin:0 0 8px;font-size:21px;display:flex;gap:10px;align-items:center;color:#fff}
+.tool-card h3 .ticon{width:38px;height:38px;flex:none;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 12px 24px rgba(0,0,0,.3)}
+.tool-card h3 svg{width:20px;height:20px;color:#fff}
+.tool-card p{color:#d6daf5;line-height:1.6}
+.tool-out{margin-top:14px;padding:14px;border-radius:16px;background:rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.12);line-height:1.6;font-size:14.5px;color:#eef0ff;white-space:pre-line;overflow-wrap:anywhere}
+.tool-out:empty{display:none}
+.tool-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.tool-fields label{margin:0;font-size:13px}
+.tool-fields input{margin-top:6px}
+.stress-row{display:grid;grid-template-columns:1fr auto;gap:8px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.stress-row:last-child{border-bottom:0}
+.stress-row b{color:#fff}.stress-row span{color:#d6daf5;font-size:13px}
+.duel-axis{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:14px}
+.duel-axis:last-child{border-bottom:0}
+.duel-axis .win{color:#fbbf24;font-weight:950}
+.duel-head{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;font-weight:950;color:#fff;padding-bottom:8px}
+.duel-head span:last-child{text-align:right}.duel-axis span:last-child{text-align:right}
+.script-step{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.script-step:last-child{border-bottom:0}
+.script-step b{color:#fbbf24}
+.tool-btns{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+
+@media(max-width:900px){
+ .hero{padding:18px 0 6px!important;gap:4px!important}
+ h1{font-size:40px!important;margin:8px 0!important}
+ .lede{font-size:15px!important;line-height:1.45!important;margin:0 0 12px}
+ .hero p:has(.cta){display:flex;gap:8px;flex-wrap:nowrap;margin:0}
+ .cta{padding:13px 15px!important;font-size:15px;white-space:nowrap}.ghost{padding:12px 13px!important;margin:0!important;font-size:15px;white-space:nowrap}
+ .hero .pill{margin-top:10px;font-size:11px;line-height:1.45}
+ .stage{min-height:330px;margin-top:6px}
+ .stage .card3d{margin-top:78px;padding:20px}
+ .bigscore{font-size:62px}
+ .ring3d.r2{width:330px;height:330px;margin:-165px 0 0 -165px}
+ .chip3d.c1{left:0}.chip3d.c2{right:0}
+ section{padding:34px 0}
+}
+@media(prefers-reduced-motion:reduce){.baton,.node3d,.chip3d,.ring3d,.stage .card3d{animation:none!important}}

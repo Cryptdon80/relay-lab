@@ -7,7 +7,7 @@ Open `index.html` in a browser. No build step, no network, no accounts.
 Run tests with `node test.mjs`.
 
 ## What it does
-Ranks six concepts (Care Relay, Shift Relay, Study Relay, Relief Relay, Memory Relay, Access Relay) from your inputs: theme words, target, build hours, team size, demo confidence and risk appetite. Scores cover creativity, technical depth, practicality, theme fit, buildability and demo strength. Click a card to pick it, copy a one page brief, and work the gate checklist.
+Ranks six concepts (Care Relay, Shift Relay, Study Relay, Relief Relay, Memory Relay, Access Relay) from your inputs: theme words, target, build hours, team size, demo confidence and risk appetite. Scores cover creativity, technical depth, practicality, theme fit, buildability and demo strength. Click a card to pick it, copy a one page brief, run the theme stress test and head to head duel, rehearse with the demo script and pitch timer, plan the hour budget, download the prep pack, and work the gate checklist.
 
 ## Files
 - `index.html`, `styles.css`, `app.js` for the page
