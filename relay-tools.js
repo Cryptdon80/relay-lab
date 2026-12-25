@@ -1,4 +1,4 @@
-/* RelayLab prep tools, 2026-12-24. Prep only, not submission code.
+/* RelayLab prep tools, 2026-12-24. Strategy lab for the event window.
    Theme stress test, head to head duel, demo script, hour planner, pitch timer.
    All numbers come from the deterministic engine in scoring.js. */
 (function () {
@@ -78,7 +78,7 @@
   /* Export the full prep pack as a file. */
   $("exportBtn").addEventListener("click", function () {
     var inp = inputs(), ranked = window.LabScoring.rank(inp), top = ranked[0];
-    var lines = ["PREP PACK ONLY. NOT SUBMISSION CODE.", "Theme input: " + (inp.theme || "not set"),
+    var lines = ["STRATEGY PACK FOR THE EVENT WINDOW.", "Theme input: " + (inp.theme || "not set"),
       "Target: " + inp.track + ", " + inp.hours + " build hours, team of " + inp.team, "",
       "Ranking:"].concat(ranked.map(function (r, i) {
         return (i + 1) + ". " + r.name + " " + r.total.toFixed(1) + "/100. " + r.why;

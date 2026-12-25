@@ -1,8 +1,6 @@
 
 const $=id=>document.getElementById(id);
-const burger=$("burger"),menu=$("menu");
-burger.addEventListener("click",()=>{const open=menu.classList.toggle("open");burger.classList.toggle("open",open);burger.setAttribute("aria-expanded",open);burger.setAttribute("aria-label",open?"Close menu":"Open menu")});
-menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{menu.classList.remove("open");burger.classList.remove("open")}));
+/* Menu owned by relay-editorial.js */
 const tilt=$("tilt");
 if(tilt&&matchMedia("(pointer:fine)").matches){tilt.addEventListener("mousemove",e=>{const r=tilt.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;tilt.style.transform=`rotateY(${x*16}deg) rotateX(${-y*14}deg) translateZ(0)`});tilt.addEventListener("mouseleave",()=>tilt.style.transform="")}
 let selected=null,last=null;
@@ -25,7 +23,7 @@ function render(){
 ["theme","track","hours","team","demo","risk"].forEach(id=>$(id).addEventListener("input",render));
 document.querySelectorAll("[data-preset]").forEach(b=>b.addEventListener("click",()=>{const p=JSON.parse(b.dataset.preset);Object.entries(p).forEach(([k,v])=>{if($(k))$(k).value=v});selected=null;render()}));
 $("copyBtn").addEventListener("click",async()=>{const sel=last.find(r=>r.id===selected),inp=inputs();
- const text=`PREP BRIEF ONLY. NOT SUBMISSION CODE.\nConcept: ${sel.name} (${sel.total.toFixed(1)}/100)\nTheme input: ${inp.theme||"not set"}\nTarget: ${inp.track}, ${inp.hours} build hours, team of ${inp.team}\nPitch: ${sel.pitch}\nDemo moment: ${sel.demoMoment}\nFirst move in window: ${sel.firstMove}\nKill risk: ${sel.killRisk}`;
+ const text=`STRATEGY BRIEF FOR THE EVENT WINDOW.\nConcept: ${sel.name} (${sel.total.toFixed(1)}/100)\nTheme input: ${inp.theme||"not set"}\nTarget: ${inp.track}, ${inp.hours} build hours, team of ${inp.team}\nPitch: ${sel.pitch}\nDemo moment: ${sel.demoMoment}\nFirst move in window: ${sel.firstMove}\nKill risk: ${sel.killRisk}`;
  try{await navigator.clipboard.writeText(text);$("copyMsg").textContent="Copied."}catch(e){$("copyMsg").textContent=text}});
 function gates(){const all=[...document.querySelectorAll(".gate")],done=all.filter(x=>x.checked).length;
  $("gateMsg").textContent=done===all.length?"All gates checked. Still reconfirm official rules at kickoff.":done+" of "+all.length+" gates checked."}

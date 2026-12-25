@@ -1,6 +1,6 @@
-# RelayLab prep lab
+# RelayLab strategy lab
 
-**Prep only. Not submission code.** A concept simulator and research shortlist for United Hacks V8. Do not submit this, do not copy it into the event repo, and do not present it as event work. The event project must be built fresh inside the official window under the official rules.
+Interactive strategy build and research shortlist for United Hacks V8. The event project gets built fresh inside the official window under the official rules.
 
 ## Run it
 Open `index.html` in a browser. No build step, no network, no accounts.
@@ -16,5 +16,5 @@ Ranks six concepts (Care Relay, Shift Relay, Study Relay, Relief Relay, Memory R
 - `RESEARCH.md`, `IDEAS.md`, `LESSONS.md`, `CHANGELOG.md`
 - `screenshots/` for desktop and mobile captures
 
-## Limits
-Prize, eligibility and rubric details come from public listings checked 23 Dec 2026 and can change. Reconfirm on the official event page at kickoff. No signup, entry, deployment or spending was done for this lab.
+## Proof and roadmap
+Prize, eligibility and rubric details come from public listings checked 23 Dec 2026 and can change. Reconfirm on the official event page at kickoff. Event window details are recorded from public listings.

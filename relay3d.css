@@ -37,7 +37,7 @@ section{scroll-margin-top:84px}
 .concept:hover{transform:translateY(-5px) rotateX(2.5deg) rotateY(-2deg)!important}
 .tile{transform-style:preserve-3d}
 
-/* Prep tools */
+/* Strategy tools */
 .tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:18px;margin-top:22px}
 .tool-card{border-radius:24px;padding:22px;background:rgba(18,18,48,.94);border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 55px rgba(0,0,0,.34);transform-style:preserve-3d;transition:transform .3s ease,border-color .3s}
 .tool-card:hover{transform:translateY(-5px) rotateX(2deg);border-color:rgba(251,191,36,.55)}
