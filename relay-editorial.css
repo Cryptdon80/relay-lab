@@ -148,3 +148,13 @@ html[data-theme="light"] .verdict button.action{background:rgba(255,255,255,.16)
   .hero p:has(.cta){flex-wrap:wrap!important}
   .lede{overflow-wrap:break-word}
 }
+
+/* Review loop 26 Dec: keep floating proof chips off the card copy; lift muted hero text */
+.stage{overflow:visible}
+.card3d{padding-top:64px!important}
+.chip3d{z-index:3;max-width:46%}
+#heroPick{color:#2c2750!important;font-weight:600}
+#heroWhy{color:#4e4b66!important}
+html[data-theme="dark"] #heroPick{color:#e8e4ff!important}
+html[data-theme="dark"] #heroWhy{color:#c9c3e8!important}
+:focus-visible{outline:3px solid #b45309;outline-offset:3px}
